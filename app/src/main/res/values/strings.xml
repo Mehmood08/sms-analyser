@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SMS Analyser</string>
+    <string name="grant_sms_permission">Grant SMS Permission</string>
+    <string name="status_initial">Grant SMS permission to analyze transactions.</string>
+    <string name="status_loading">Reading and summarizing bank SMS...</string>
+    <string name="status_denied">SMS permission denied. App cannot read transaction messages.</string>
+    <string name="status_done">Monthly transaction summary</string>
+    <string name="no_data">No bank transaction SMS found.</string>
+</resources>
